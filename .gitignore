@@ -1,0 +1,7 @@
+﻿*.parquet
+*.npy
+*.pt
+*.zip
+__pycache__/
+CLAUDE.md
+notes/
